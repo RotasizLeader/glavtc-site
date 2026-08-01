@@ -1,0 +1,53 @@
+services:
+  wordpress:
+    image: wordpress:6.6-php8.3-apache
+    container_name: glavtc_site_wordpress
+    restart: unless-stopped
+    depends_on:
+      mysql:
+        condition: service_healthy
+    ports:
+      - "${WORDPRESS_PORT:-8090}:80"
+    environment:
+      WORDPRESS_DB_HOST: mysql:3306
+      WORDPRESS_DB_NAME: ${WORDPRESS_DB_NAME:-glavtc_site}
+      WORDPRESS_DB_USER: ${WORDPRESS_DB_USER:-glavtc_site}
+      WORDPRESS_DB_PASSWORD: ${WORDPRESS_DB_PASSWORD:-change-me-local}
+      WORDPRESS_CONFIG_EXTRA: |
+        define('WP_ENVIRONMENT_TYPE', 'local');
+        define('DISALLOW_FILE_EDIT', true);
+    volumes:
+      - wordpress_data:/var/www/html
+      - ./wp-content/themes:/var/www/html/wp-content/themes
+      - ./wp-content/plugins:/var/www/html/wp-content/plugins
+      - ./wp-content/uploads:/var/www/html/wp-content/uploads
+    networks:
+      - glavtc_site
+
+  mysql:
+    image: mysql:8.4
+    container_name: glavtc_site_mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: ${WORDPRESS_DB_NAME:-glavtc_site}
+      MYSQL_USER: ${WORDPRESS_DB_USER:-glavtc_site}
+      MYSQL_PASSWORD: ${WORDPRESS_DB_PASSWORD:-change-me-local}
+      MYSQL_ROOT_PASSWORD: ${WORDPRESS_DB_ROOT_PASSWORD:-change-me-root-local}
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks:
+      - glavtc_site
+
+volumes:
+  wordpress_data:
+  mysql_data:
+
+networks:
+  glavtc_site:
+    driver: bridge
+
