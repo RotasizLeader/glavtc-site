@@ -22,8 +22,8 @@ let galleryLightbox = null;
 
 const translations = {
   tr: {
-    metaTitle: 'GLA VTC | TruckersMP Konvoy ve Topluluk Sitesi',
-    metaDescription: "GLA VTC topluluğunu keşfedin. Düzenli konvoylar, yönetim ekibi, galeri ve Discord başvuru bağlantısı tek yerde.",
+    metaTitle: 'GLA Logistics',
+    metaDescription: "GLA Logistics topluluğunu keşfedin. Düzenli konvoylar, yönetim ekibi, galeri ve Discord başvuru bağlantısı tek yerde.",
     ui: {
       toggleNav: 'Menüyü aç/kapat',
       languageSwitch: 'Dil seçimi'
@@ -36,7 +36,7 @@ const translations = {
       discord: 'Discord'
     },
     hero: {
-      badge: 'GLA VTC',
+      badge: 'GLA LOGISTICS',
       title: 'GLA LOGISTICS',
       lead: 'Düzenli etkinlikler, temiz ekip yapısı ve aktif topluluk ruhu.',
       primaryCta: 'Başvuru / Discord',
@@ -44,7 +44,7 @@ const translations = {
     },
     about: {
       label: 'Hakkımızda',
-      title: 'GLA VTC, birlikte keyifli zaman geçirmek isteyen sürücülerin buluşma noktası.',
+      title: 'GLA Logistics, birlikte keyifli zaman geçirmek isteyen sürücülerin buluşma noktası.',
       cards: [
         {
           icon: 'bi-people-fill',
@@ -112,7 +112,7 @@ const translations = {
       items: [
         {
           title: 'Topluluktan kare',
-          text: 'GLA konvoy atmosferini yansıtan seçili görüntü.',
+          text: 'GLA Logistics konvoy atmosferini yansıtan seçili görüntü.',
           image: '/images/gallery/galeri1.webp',
           width: 5760,
           height: 3600
@@ -128,7 +128,7 @@ const translations = {
     },
     apply: {
       label: 'Başvuru',
-      title: "GLA'ya katılmak istiyorsan, ilk durak Discord.",
+      title: "GLA Logistics'e katılmak istiyorsan, ilk durak Discord.",
       text: 'Başvuru tarafı sade ve doğrudan ilerlemeli. Önce toplulukla tanış, sonra gerekli yönlendirmeleri tek yerden gör.',
       primaryCta: 'Discord Bilgisi',
       secondaryCta: 'Bizi Tanı',
@@ -151,8 +151,8 @@ const translations = {
     }
   },
   en: {
-    metaTitle: 'GLA VTC | TruckersMP Convoy and Community Site',
-    metaDescription: 'Explore the GLA VTC community. Regular convoys, management team, gallery, and Discord application access in one place.',
+    metaTitle: 'GLA Logistics',
+    metaDescription: 'Explore the GLA Logistics community. Regular convoys, management team, gallery, and Discord application access in one place.',
     ui: {
       toggleNav: 'Toggle navigation',
       languageSwitch: 'Language switch'
@@ -165,7 +165,7 @@ const translations = {
       discord: 'Discord'
     },
     hero: {
-      badge: 'GLA VTC',
+      badge: 'GLA LOGISTICS',
       title: 'GLA LOGISTICS',
       lead: 'Regular convoys, a clean team structure, and an active community spirit.',
       primaryCta: 'Apply / Discord',
@@ -173,7 +173,7 @@ const translations = {
     },
     about: {
       label: 'About',
-      title: 'GLA VTC is a meeting point for drivers who want to enjoy the road together.',
+      title: 'GLA Logistics is a meeting point for drivers who want to enjoy the road together.',
       cards: [
         {
           icon: 'bi-people-fill',
@@ -241,7 +241,7 @@ const translations = {
       items: [
         {
           title: 'Community frame',
-          text: 'A selected visual reflecting the GLA convoy atmosphere.',
+          text: 'A selected visual reflecting the GLA Logistics convoy atmosphere.',
           image: '/images/gallery/galeri1.webp',
           width: 5760,
           height: 3600
@@ -257,7 +257,7 @@ const translations = {
     },
     apply: {
       label: 'Application',
-      title: 'If you want to join GLA, Discord is the first stop.',
+      title: 'If you want to join GLA Logistics, Discord is the first stop.',
       text: 'The application side should feel simple and direct. First meet the community, then see the guidance in one clear place.',
       primaryCta: 'Discord Info',
       secondaryCta: 'Get to Know Us',
@@ -472,9 +472,9 @@ function renderApp(language) {
       </div>
       <nav class="navbar navbar-expand-lg navbar-dark py-3 border-bottom border-light border-opacity-10">
         <div class="container position-relative">
-          <a class="navbar-brand d-flex align-items-center gap-3" href="#">
-            <img class="brand-logo" src="/images/branding/logo-512.png" alt="GLA VTC logosu" />
-            <span class="fw-semibold brand-name">GLA VTC</span>
+          <a class="navbar-brand d-flex align-items-center gap-3" href="/">
+            <img class="brand-logo" src="/images/branding/logo-512.png" alt="GLA Logistics logosu" />
+            <span class="fw-semibold brand-name">GLA Logistics</span>
           </a>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="${t.ui.toggleNav}">
             <span class="navbar-toggler-icon"></span>
@@ -670,9 +670,9 @@ function renderApp(language) {
         <div class="row g-4 g-lg-5">
           <div class="col-lg-4">
             <div class="d-flex align-items-center gap-3 mb-3">
-              <img class="brand-logo brand-logo-footer" src="/images/branding/logo-512.png" alt="GLA VTC logosu" />
+              <img class="brand-logo brand-logo-footer" src="/images/branding/logo-512.png" alt="GLA Logistics logosu" />
               <div>
-                <div class="fw-bold brand-name">GLA VTC</div>
+                <div class="fw-bold brand-name">GLA Logistics</div>
                 <div class="text-secondary small">${t.footer.community}</div>
               </div>
             </div>

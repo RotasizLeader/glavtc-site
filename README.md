@@ -1,6 +1,6 @@
-# GLA VTC Site
+# GLA Logistics Site
 
-GLA VTC tanitim sitesi icin hazirlanmis Vite tabanli statik projedir.
+GLA Logistics tanitim sitesi icin hazirlanmis Vite tabanli statik projedir.
 
 Bu proje:
 - `glavtc.com` tanitim sitesi icindir

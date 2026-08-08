@@ -51,7 +51,7 @@ const createOgImage = async ({ logoInput, output }) => {
       <rect width="1200" height="630" fill="url(#bg)"/>
       <polygon points="0,0 420,0 130,630 0,630" fill="url(#accent)"/>
       <polygon points="880,0 1200,0 1200,260" fill="rgba(228,232,235,0.06)"/>
-      <text x="430" y="238" fill="#e4e8eb" font-size="72" font-family="Arial, Helvetica, sans-serif" font-weight="800">GLA VTC</text>
+      <text x="430" y="238" fill="#e4e8eb" font-size="72" font-family="Arial, Helvetica, sans-serif" font-weight="800">GLA Logistics</text>
       <text x="430" y="320" fill="#8ea0af" font-size="34" font-family="Arial, Helvetica, sans-serif" font-weight="500">TruckersMP konvoy ve topluluk sitesi</text>
       <text x="430" y="390" fill="#00c4e5" font-size="28" font-family="Arial, Helvetica, sans-serif" font-weight="700">glavtc.com</text>
     </svg>
